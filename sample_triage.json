@@ -1,0 +1,73 @@
+[
+  {
+    "google_place_id": "dry_run_clementina",
+    "name": "Clementina",
+    "address": "Inner Richmond, San Francisco, CA",
+    "city": "San Francisco",
+    "region": "SF",
+    "cuisine": "Italian",
+    "website_url": "https://www.clementinarestaurant.com/",
+    "context_text": "Dedicated gluten-free kitchen serving gluten-free pasta, pizza, and baked goods. Verify current hours and menu items.",
+    "safety_tier": "dedicated_gf",
+    "fryer_status": "unknown",
+    "evidence_bullets": [
+      "Kitchen is dedicated GF.",
+      "Serves certified GF items."
+    ],
+    "server_script": [
+      "Can you confirm dedicated gluten-free prep surfaces and clean gloves?",
+      "Do you use a dedicated gluten-free fryer?",
+      "Which menu items or sauces are prepared in a shared area?"
+    ],
+    "confidence_score": 0.9,
+    "last_verified_at": "2026-12-08T18:33:14.150524+00:00"
+  },
+  {
+    "google_place_id": "dry_run_gotts",
+    "name": "Gott's Roadside",
+    "address": "Palo Alto, CA",
+    "city": "Palo Alto",
+    "region": "Peninsula",
+    "cuisine": "American / Burgers",
+    "website_url": "https://www.gotts.com/",
+    "context_text": "Shared kitchen with gluten-free buns and fries; reviewers note cross-contact risk if fryers or prep surfaces are shared during rush hours.",
+    "safety_tier": "high_risk",
+    "fryer_status": "shared",
+    "evidence_bullets": [
+      "Kitchen is a shared space.",
+      "GF items are available.",
+      "Cross-contact noted in reviews."
+    ],
+    "server_script": [
+      "Do you use a dedicated gluten-free fryer?",
+      "Can you prep my meal on a clean surface with fresh gloves?",
+      "Which sauces or marinades contain wheat or soy sauce?"
+    ],
+    "confidence_score": 1.0,
+    "last_verified_at": "2026-12-08T18:33:44.422492+00:00"
+  },
+  {
+    "google_place_id": "dry_run_asian_box",
+    "name": "Asian Box",
+    "address": "Mountain View, CA",
+    "city": "Mountain View",
+    "region": "South Bay",
+    "cuisine": "Asian Bowls",
+    "website_url": "https://www.asianbox.com/",
+    "context_text": "Build-your-own bowls with gluten-free sauces available, but shared serving utensils and prep lines require explicit cross-contact precautions.",
+    "safety_tier": "protocol_driven",
+    "fryer_status": "unknown",
+    "evidence_bullets": [
+      "GF sauces available",
+      "Shared serving utensils used",
+      "Prep lines require precautions"
+    ],
+    "server_script": [
+      "Are prep areas isolated?",
+      "How are utensils cleaned?",
+      "Do you prevent cross-contamination?"
+    ],
+    "confidence_score": 0.98,
+    "last_verified_at": "2026-12-08T18:30:14.504768+00:00"
+  }
+]

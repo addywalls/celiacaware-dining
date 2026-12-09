@@ -1,0 +1,4 @@
+ollama==0.1.7
+pydantic==2.5.0
+googlemaps==4.7.0
+requests==2.31.0

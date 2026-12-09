@@ -1,0 +1,15 @@
+# Dependencies & virtualenvs
+node_modules/
+.venv/
+
+# Next.js build output
+.next/
+out/
+
+# Local environment variables & secrets
+.env*
+!.env.example
+
+# macOS & logs
+.DS_Store
+*.log

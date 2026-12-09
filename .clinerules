@@ -1,0 +1,28 @@
+# Project Rules for dining.celiacaware.org
+
+## Tech Stack
+- Next.js App Router with TypeScript
+- Tailwind CSS for styling
+- Supabase Postgres for database
+- Mobile-first PWA layout
+
+## Content Guidelines
+- Never claim "100% safe" without a dedicated gluten-free facility
+- Always include clear celiac risk disclaimers
+- Provide transparent information about safety tiers and protocols
+- Clearly distinguish between dedicated GF, protocol-driven, and high-risk restaurants
+
+## Data Standards
+- All restaurant data must be verified and updated regularly
+- Safety tier classifications:
+  * dedicated_gf: Dedicated gluten-free facility
+  * protocol_driven: Follows strict cross-contamination protocols
+  * high_risk: No dedicated GF facilities, high risk of cross-contamination
+- Fryer status classifications:
+  * dedicated: Separate fryers for GF items
+  * shared: Shared fryers with GF items
+  * unknown: Status not verified
+
+## API Usage
+- Google Places API for restaurant discovery (using two-step field mask approach)
+- Ollama for local LLM triage at temperature 0 for cost-free processing
